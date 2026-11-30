@@ -45,7 +45,6 @@ export default function BossBanner() {
           href="https://bosschallenge.xyz"
           target="_blank"
           rel="noopener noreferrer"
-          onClick={handleClose}
           aria-label="Apply by December 31 for the BOSS Challenge"
           className="justify-self-start whitespace-nowrap rounded-sm text-sm text-green-300 underline underline-offset-4 transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-400"
         >
