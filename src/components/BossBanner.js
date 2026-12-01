@@ -42,7 +42,7 @@ export default function BossBanner() {
           Start your career in bitcoin open source.
         </p>
         <a
-          href="https://bosschallenge.xyz"
+          href="https://bosschallenge.xyz/?ref=bdp-website"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Apply by December 31 for the BOSS Challenge"
